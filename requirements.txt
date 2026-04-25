@@ -1,11 +1,20 @@
+#Core RAG stack
 firecrawl-py
 qdrant-client
-streamlit
 fastembed
-firecrawl
-TTS
-python-dotenv 
-openai-agents
-python-dotenv
+
+# LLM + Voice
+ollama
 gTTS
-sentence_transformers
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# Utilities
+python-dotenv
